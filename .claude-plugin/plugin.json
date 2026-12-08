@@ -1,0 +1,14 @@
+{
+  "name": "screeny-studio",
+  "displayName": "Screeny Studio",
+  "version": "1.0.0",
+  "description": "Claude Code helpers for running, verifying, and extending the Screeny McScreenface inspiration gallery.",
+  "author": {
+    "name": "carlosjzflores69x"
+  },
+  "homepage": "https://github.com/carlosjzflores69x/screeny-mcscreenface",
+  "repository": "https://github.com/carlosjzflores69x/screeny-mcscreenface",
+  "license": "MIT",
+  "keywords": ["ui-inspiration", "react", "vite"],
+  "icon": "./.claude-plugin/icon.png"
+}

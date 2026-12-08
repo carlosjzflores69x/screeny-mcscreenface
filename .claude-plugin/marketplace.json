@@ -1,0 +1,16 @@
+{
+  "name": "screeny-mcscreenface",
+  "description": "Claude Code helpers for the Screeny McScreenface mobile UI inspiration demo.",
+  "owner": {
+    "name": "carlosjzflores69x"
+  },
+  "plugins": [
+    {
+      "name": "screeny-studio",
+      "source": "./",
+      "description": "Claude Code helpers for running, verifying, and extending the Screeny McScreenface inspiration gallery.",
+      "category": "development",
+      "tags": ["ui-inspiration", "react", "vite"]
+    }
+  ]
+}
